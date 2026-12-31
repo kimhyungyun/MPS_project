@@ -18,7 +18,7 @@ export const menuData: MenuItem[] = [
       { title: "정회원 캠프 공지 게시판", href: "/mpspain/mpschamp" },
       //{ title: "문의하기", href: "/mpspain/mpschamp/questionroom" },
       { title: "캠프 자료실", href: "/mpspain/mpschamp/dataroom1" },
-      { title: "정회원 자료실", href: "/mpspain/mpschamp/mpsdataroom" },
+      { title: "정회원 자료실", href: "/mpspain/mpspain/mpsdataroom" },
     ],
   },
 
